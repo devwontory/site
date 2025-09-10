@@ -51,6 +51,6 @@
     "storybook": "^9.0.10",
     "tailwindcss": "catalog:style",
     "typescript": "catalog:core",
-    "vite": "^6.3.5"
+    "vite": "^6.3.6"
   }
 }
